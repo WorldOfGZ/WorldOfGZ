@@ -1,16 +1,30 @@
-## Hi there 👋
+# 👋 Hi, I'm Gloup, from former WorldOfGZ!
+
+## 👨‍💻 About Me
+- **Professional jack-of-all-trades** with a passion for learning and solving problems.
+- I thrive on versatility, picking up new tools and technologies as needed.
+- WorldOfGz? Yeah, it's was a very old database of ressource for electronic, coding, DIY, ...
+
+## 🛠️ Tech Stack
+- **Web Development**: PHP, HTML, CSS, JavaScript
+- **Programming Languages**: Python, JavaScript, .NET
+- Always open to exploring new frameworks and languages!
+
+## 🎮 Hobbies & Interests
+- Coding cool stuff
+- Gaming (always up for a challenge!)
+- Open to discovering new fun things—suggestions welcome!
+
+## 🚀 What I'm Looking For
+Maybe you can find something fun! I’m always excited about new opportunities, collaborations, and fun projects.
+
+---
+
+> _“Code, game, repeat.”_
+
+---
 
 <!--
-**WorldOfGZ/WorldOfGZ** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+**WorldOfGZ/WorldOfGZ** is a ✨ special ✨ repository because its `README.md` appears on your GitHub profile. 
+You can customize this section further!
 -->
