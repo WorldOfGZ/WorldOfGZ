@@ -18,11 +18,11 @@
 ## 🚀 What I'm Looking For
 Maybe you can find something fun! I’m always excited about new opportunities, collaborations, and fun projects.
 
----
+
 
 > _“Code, game, repeat.”_
 
----
+
 
 <!--
 **WorldOfGZ/WorldOfGZ** is a ✨ special ✨ repository because its `README.md` appears on your GitHub profile. 
