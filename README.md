@@ -12,6 +12,7 @@
 
 ## 🎮 Hobbies & Interests
 - Coding cool stuff
+- Observe the sky! Hey, why don't look at my awesome tool [MyAstroBoard](https://github.com/WorldOfGZ/myastroboard) 😀
 - Gaming (always up for a challenge!)
 - Open to discovering new fun things—suggestions welcome!
 
