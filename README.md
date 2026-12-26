@@ -11,10 +11,10 @@
 - Always open to exploring new frameworks and languages!
 
 ## 🎮 Hobbies & Interests
-- Coding cool stuff
+- Coding cool stuff, printing a lot
 - Observe the sky! Hey, why don't look at my awesome tool [MyAstroBoard](https://github.com/myastroboard/myastroboard) 😀
 - Gaming (always up for a challenge!)
-- Open to discovering new fun things—suggestions welcome!
+- Open to discovering new fun things!
 
 ## 🚀 What I'm Looking For
 Maybe you can find something fun! I’m always excited about new opportunities, collaborations, and fun projects.
